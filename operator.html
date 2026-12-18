@@ -19,6 +19,16 @@
       gtag('js', new Date());
       gtag('config', 'G-QRMNN6HBDZ');
     </script>
+    <style>
+        /* Operator variants: let a job break between bullets (never splitting a bullet
+           or leaving a title alone) so trimmed sections don't leave blank page ends. */
+        @media print {
+            .job { break-inside: auto; page-break-inside: auto; }
+            .job ul { orphans: 2; widows: 2; }
+            .job-header, .company-desc { break-after: avoid; page-break-after: avoid; }
+            .job li:first-child { break-before: avoid; page-break-before: avoid; }
+        }
+    </style>
 </head>
 <body>
     <div class="top-bar">
@@ -63,24 +73,6 @@
 
         <section class="summary">
             <p>Product and operating executive with 15+ years building teams, shipping products, and running programs across government, startups, and PE-backed software. At Euna Solutions, a $100M+ SaaS business serving 3,000+ public agencies, ran product strategy across 10+ acquisitions, built the product marketing team, and led two acquisition integrations hands-on. Previously ran data and innovation operations as Chief Data Officer of Los Angeles and Chief Innovation Officer of Sacramento, and helped scale Code for America from 3 to 60+ staff. Has bought government technology and sold it.</p>
-        </section>
-
-        <section class="skills">
-            <h2>Areas of Expertise</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h4>Product & AI</h4>
-                    <p>Portfolio Management, Product Launch, AI Product Delivery, Product Marketing</p>
-                </div>
-                <div class="skill-category">
-                    <h4>Go-to-Market & M&A</h4>
-                    <p>GTM Execution, Sales Enablement, Cross-Sell & Expansion, M&A Integration & Diligence</p>
-                </div>
-                <div class="skill-category">
-                    <h4>Public Sector Domain</h4>
-                    <p>Budgeting & Fiscal Policy, Grants, Procurement, Open Data & Analytics</p>
-                </div>
-            </div>
         </section>
 
         <section class="experience">
@@ -143,7 +135,7 @@
                 </div>
                 <ul>
                     <li>Stood up the <strong>Mayor's Office for Innovation and Entrepreneurship</strong>: designed the org, set up its funding, and hired permanent staff; codified by ordinance so the office outlasted the administration.</li>
-                    <li>Designed and launched the <strong>$10M Innovation & Growth Fund</strong> for entrepreneurship, economic diversification, and civic tech; won unanimous City Council approval (9–0).</li>
+                    <li>Designed and launched the <strong>$10M Innovation & Growth Fund</strong>—the largest innovation fund of any mid-sized city in the country—for entrepreneurship, economic diversification, and civic tech; won unanimous City Council approval (9–0).</li>
                     <li>Ran <strong>RAILS</strong>, a $1M grant program for 15 startup ecosystem builders, from concept to funded grantees in under four months, processing 140+ applications.</li>
 					<li>Structured and closed a first-of-its-kind <strong>municipal LP investment in 500 Startups</strong>, securing a commitment to establish a local presence in Sacramento.</li>
                 </ul>
@@ -160,8 +152,9 @@
                 <ul>
                     <li>Built and ran the <strong>Mayor's Performance Dashboard</strong>, used in weekly reviews by senior staff and department heads to track KPIs and hold departments accountable; replacing third-party tools saved the city $180K.</li>
                     <li>Built LA's first citywide <strong>data science team</strong> and embedded analytics with Fire, Personnel, and Economic Development, running predictive pilots in fire risk, hiring, and sanitation and improving permitting and inspections.</li>
+                    <li>Replaced siloed, Excel-based departmental reporting with cloud dashboards and real-time KPIs wired into citywide strategy reviews.</li>
                     <li>Published 400+ datasets from 20+ departments in under a year, taking LA to <strong>#1 nationally in open data</strong> and earning Platinum Open Data Certification from the World Council on City Data.</li>
-                    <li>Launched the <strong>GeoHub</strong>, an open GIS platform with 1,000+ datasets built with Esri, later cited by White House officials as a best practice.</li>
+                    <li>Launched the <strong>GeoHub</strong>, an open GIS platform with 1,000+ datasets built with Esri; became a national model, cited by White House officials as a best practice.</li>
                 </ul>
             </article>
 
@@ -177,8 +170,9 @@
                 <ul>
                     <li>Helped build and scale the organization from <strong>pilot to national nonprofit</strong>, growing staff from 3 to 60+, revenue to $15M+ annually, and government partnerships from 3 cities to 30+.</li>
                     <li>Built CfA's <strong>product function</strong>, leading development of tools for permitting, public records, justice reform, and benefits access; drove <strong>250+ deployments</strong> of its open source tools in cities nationwide.</li>
-                    <li>Built and ran the <strong>Code for America Fellowship</strong>, placing 75+ technologists in city halls who shipped 30+ digital services now used by millions, and launched the <strong>first GovTech startup accelerator</strong>, whose companies (OpenCounter, NextRequest, Remix) were each later acquired.</li>
+                    <li>Built and ran the <strong>Code for America Fellowship</strong>, placing 75+ technologists in city halls who shipped 30+ digital services now used by millions (alumni were among the early staff of <strong>18F</strong> and the <strong>U.S. Digital Service</strong>), and launched the <strong>first GovTech startup accelerator</strong>, whose companies (OpenCounter, NextRequest, Remix) were each later acquired.</li>
                     <li>Ran business development and fundraising, managing <strong>multi-million-dollar partnerships</strong> with Omidyar, Google.org, and the Knight Foundation, and chaired the annual Summit, running it as a profitable event for 500+ civic leaders.</li>
+                    <li>Helped <strong>20+ cities</strong> stand up offices of technology and innovation and reorganize to build in-house tech capacity.</li>
                 </ul>
             </article>
         </section>

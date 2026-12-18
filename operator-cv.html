@@ -21,6 +21,16 @@
       gtag('config', 'G-QRMNN6HBDZ');
     </script>
 
+    <style>
+        /* Operator variants: let a job break between bullets (never splitting a bullet
+           or leaving a title alone) so trimmed sections don't leave blank page ends. */
+        @media print {
+            .job { break-inside: auto; page-break-inside: auto; }
+            .job ul { orphans: 2; widows: 2; }
+            .job-header, .company-desc { break-after: avoid; page-break-after: avoid; }
+            .job li:first-child { break-before: avoid; page-break-before: avoid; }
+        }
+    </style>
 </head>
 <body>
 	<div class="top-bar">
@@ -65,28 +75,6 @@
 
         <section class="summary">
             <p>Product and operating executive with 15+ years building teams, shipping products, and running programs across government, startups, and PE-backed software. At Euna Solutions, a $100M+ SaaS business serving 3,000+ public agencies, ran product strategy across 10+ acquisitions, built the product marketing team, and led two acquisition integrations hands-on. Previously ran data and innovation operations as Chief Data Officer of Los Angeles and Chief Innovation Officer of Sacramento, and helped scale Code for America from 3 to 60+ staff. Has bought government technology and sold it.</p>
-        </section>
-
-        <section class="skills">
-            <h2>Areas of Expertise</h2>
-            <div class="skills-grid cols-4">
-                <div class="skill-category">
-                    <h4>Product & AI</h4>
-                    <p>Portfolio Management, Product Launch, AI Delivery, Product Marketing</p>
-                </div>
-                <div class="skill-category">
-                    <h4>Go-to-Market & M&A</h4>
-                    <p>GTM Execution, Sales Enablement, M&A Integration & Diligence</p>
-                </div>
-                <div class="skill-category">
-                    <h4>Public Sector Domain</h4>
-                    <p>Budgeting & Fiscal Policy, Grants, Procurement</p>
-                </div>
-                <div class="skill-category">
-                    <h4>Operating Leadership</h4>
-                    <p>Hiring & Team Building, Program Delivery, Performance Management</p>
-                </div>
-            </div>
         </section>
 
         <section class="experience">
