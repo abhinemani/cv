@@ -100,6 +100,13 @@ li:last-child { margin-bottom: 0; }
 
 .speaking-summary { font-size: 0.875rem; color: var(--text-secondary); }
 
+/* === Screen spacing === */
+/* Web view only; print spacing is tuned separately so the PDFs fit their pages. */
+@media screen {
+    .header { margin-bottom: 0.625rem; }
+    .job + .job { margin-top: 1.75rem; }
+}
+
 /* === Print === */
 @media print {
     .top-bar { display: none; }
